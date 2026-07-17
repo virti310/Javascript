@@ -1,0 +1,49 @@
+*{
+    margin: auto;
+    padding: auto;
+}
+.box
+{
+    margin-top: 20px;
+    width:1000px;
+    background-color: rgb(230, 241, 251);
+}
+.title
+{
+    background-color: rgb(24, 66, 120);
+    color: white;
+    height: 30px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-bottom: 20px;
+}
+.middle
+{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.button
+{
+    background-color: rgb(148, 152, 238);
+    height: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+}
+.data
+{
+    background-color: rgb(24, 66, 120) ;
+    color: white;
+    padding-left: 15px;
+    height: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.datalist{
+    padding-left: 15px;
+    padding-right: 15px;
+    border: 1px solid black;
+
+}

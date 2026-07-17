@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box
+        {
+            border: 1px solid #000;
+            padding: 30px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div ondrop="DropEvent(event)" ondragover="DragOverEvent(event)" id="box1" class="box">
+        <p ondragstart="DragStartEvent(event)" id="p1" draggable="true">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt recusandae modi temporibus quasi nemo consequatur cum, ad nostrum, similique eligendi magni at quae neque nobis maiores rerum optio odio molestias!</p>
+    </div>
+    <div ondrop="DropEvent(event)" ondragover="DragOverEvent(event)" id="box2" class="box">
+        
+    </div>
+<script src="drag_drop.js"></script> 
+</body>
+</html>

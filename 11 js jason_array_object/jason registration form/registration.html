@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="registration.css">
+</head>
+<body>
+  <!-- title -->
+  <div class="box">
+    <div class="title">Registration</div>
+
+    <!-- center part -->
+    <div class="middle">
+        <!-- name -->
+        <label id="Lname" style="font-weight: bold;">Name:</label>
+        <br>
+        <input type="text" id="txtName" placeholder="Name" style="width: 970px; margin-bottom: 15px;">
+
+        <!-- email -->
+        <label id="Lemail" style="font-weight: bold;">Email:</label>
+        <br>
+        <input type="text" id="txtEmail" placeholder="Email" style="width: 970px; margin-bottom: 15px;">
+
+        <!-- city -->
+        <label id="city" style="font-weight: bold;">City:</label>
+        <br>
+        <select name="" id="dropCity" style="width: 975px; height: 25px;">
+            <option value="himmatnagar">himmatnagar</option>
+            <option value="vijapur">vijapur</option>
+            <option value="idar">idar</option>
+            <option value="gandhinagar">gandhinagar</option>
+            <option value="mehsana">mehsana</option>
+            <option value="talod">talod</option>
+        </select>
+        <br><br>
+
+        <!-- gender -->
+        <label id="Lgen" style="font-weight: bold; ">Gender:</label><br>
+
+        <input type="radio" name="gender" id="rdo1" value="Male" style="margin-bottom: 15px;">
+        <label id="Male">Male</label>
+
+        <input type="radio" name="gender" id="rdo2" value="Female">
+        <label id="Female">Female</label>
+        <br>
+
+        <!-- address -->
+        <label id="Ladd" style="font-weight: bold;">Address:</label>
+        <br>
+        <input type="text" id="txtAddress" placeholder="Address" style="width: 970px; margin-bottom: 15px;">
+
+        <!-- date -->
+        <label id="Ldate" style="font-weight: bold;">Date:</label>
+        <br>
+        <input type="date" id="txtDate" placeholder="dd-mm-yyyy" style="width: 970px; margin-bottom: 15px;"><br><br>
+
+    </div>
+
+    <!-- registration button -->
+     <input type="hidden" name="hidIndex" id="hidIndex" value="">
+    <div class="button">
+        <input type="button" id="btn1Save" style="background-color:rgb(24, 66, 120); color: white; height: 30px;"
+            value="Registration Now" onclick="btnSave()">
+    </div>
+
+    <!-- update -->
+   
+
+    <!-- data line-showpiece -->
+    <div class="data">Data</div>
+
+    <!-- ***************************  tr-td *************************  -->
+
+    <div class="datalist ">
+        <table id="mytable" cellpadding="0" cellspacing="0" border="1" align="center"
+            style="width:950px; margin-top: 10px; margin-bottom: 10px;">
+
+            <!-- table head -->
+            <thead>
+                <tr style="height: 40px; text-align: center;">
+                    <td id="">No</td>
+                    <td>Name</td>
+                    <td>Email</td>
+                    <td>City</td>
+                    <td>Gender</td>
+                    <td>Address</td>
+                    <td>Date</td>
+                    <td>Edit</td>
+                    <td id="">Delete</td>
+                </tr>
+            </thead>
+
+            <!-- table body -->
+            <tbody  id="AddRow" style="text-align: center;">
+
+
+            </tbody>
+        </table>
+
+    </div>
+
+
+
+
+
+</div>
+
+<label id="lbl1"></label>
+  <script src="registration.js"></script>
+</body>
+</html>

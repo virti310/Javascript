@@ -1,0 +1,87 @@
+<!-- <!DOCTYPE html>  
+<html>  
+<head>  
+<title> jQuery each() method </title>  
+  
+<script src="jquery-3.7.1.min.js"></script>  
+</head>  
+<body>  
+<h2> Welcome to the javaTpoint.com </h2>  
+<ul>  
+<li> First element </li>  
+<li> Second element </li>  
+<li> Third element </li>  
+<li> Fourth element </li>  
+</ul>  
+<p>  
+Click the following button to see the list of <b> li </b> elements.  
+</p>  
+<button onclick = fun()> Click me </button>  
+<script>  
+function fun(){  
+$(document).ready(function(){  
+$("li").each(function(){  
+alert($(this).text())  
+});  
+});  
+}  
+</script>  
+</body>  
+</html>   -->
+<!DOCTYPE html>  
+<html>  
+<head>  
+<title> jQuery each() method </title>  
+  
+<script src="jquery-3.7.1.min.js"></script>  
+<style>  
+body{  
+text-align: center;  
+}  
+ul{  
+list-style-type: none;  
+float: left;  
+}  
+li {  
+width: 40px;  
+height: 40px;  
+margin: 5px;  
+padding: 5px;  
+font-size: 20px;  
+float: left;  
+border: 2px solid blue;  
+}  
+button{  
+font-size: 20px;  
+}  
+</style>  
+</head>  
+<body>  
+<h2> Welcome to the javaTpoint.com </h2>  
+<ul>  
+<li> 1 </li>  
+<li> 2 </li>  
+<li> 3 </li>  
+<li id = "i4"> Stop </li>  
+<li> 5 </li>  
+<li> 6 </li>  
+</ul>  
+<button onclick = "fun()"> Click me </button>  
+<p></p>  
+  
+<script>  
+function fun() {  
+$(document).ready(function(){  
+$("li").each(function(index, element) {  
+$(element).css("background", "lightgreen");  
+if ($(this).is("#i4")) {  
+$("p").text("Index begins with 0. So, the function stopped at position: " + index ).css("fontSize", "20px");  
+return false;  
+}  
+});  
+});  
+}  
+</script>  
+  
+</body>  
+</html>  

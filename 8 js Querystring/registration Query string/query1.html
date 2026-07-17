@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Name:
+    <label id="lbl1"></label>
+    <br><br><br>
+    Email:
+    <label id="lbl2"></label>
+    <br><br><br>
+    Gender:
+    <label id="lbl3"></label>
+    <br><br><br>
+    Caste:
+    <label id="lbl4"></label>
+    <br><br><br>
+    Date of Birth:
+    <label id="lbl5"></label>
+    <br><br><br>
+    Mobile Number:
+    <label id="lbl6"></label>
+    <br><br><br>
+    Address:
+    <label id="lbl7"></label>
+    <br><br><br>
+    Landline Number:
+    <label id="lbl8"></label>
+    <br><br><br>
+    Annual income:
+    <label id="lbl9"></label>
+    <br><br><br>
+    State:
+    <label id="lbl10"></label>
+    <br><br><br>
+    City:
+    <label id="lbl11"></label>
+    <br><br><br>
+    Pincode:
+    <label id="lbl12"></label>
+    <br><br><br>
+    PaymentMethod:
+    <label id="lbl13"></label>
+    <br><br><br>
+    Employmentstatus:
+    <label id="lbl14"></label>
+    <br><br><br>
+    WorkExperience:
+    <label id="lbl15"></label>
+    <br><br><br>
+    <script>
+        var QueryString = new URLSearchParams(window.location.search);
+        window.onload = function()
+        {
+            
+            if(QueryString.has("Name") == true)
+            {
+                lbl1.innerHTML = QueryString.get("Name");
+            }
+            if(QueryString.has("Gender") == true)
+            {
+                lbl2.innerHTML = QueryString.get("Gender");
+            }
+            if(QueryString.has("Email") == true)
+            {
+                lbl3.innerHTML = QueryString.get("Email");
+            }
+            if(QueryString.has("Caste") == true)
+            {
+                lbl4.innerHTML = QueryString.get("Caste");
+            }
+            if(QueryString.has("DateofBirth") == true)
+            {
+                lbl5.innerHTML = QueryString.get("DateofBirth");
+            }
+            if(QueryString.has("MobileNumber") == true)
+            {
+                lbl6.innerHTML = QueryString.get("MobileNumber");
+            }
+            if(QueryString.has("Address") == true)
+            {
+                lbl7.innerHTML = QueryString.get("Address");
+            }
+            if(QueryString.has("LandlineNumber") == true)
+            {
+                lbl8.innerHTML = QueryString.get("LandlineNumber");
+            }
+            if(QueryString.has("Annualincome") == true)
+            {
+                lbl9.innerHTML = QueryString.get("Annualincome");
+            }
+            if(QueryString.has("state") == true)
+            {
+                lbl10.innerHTML = QueryString.get("state");
+            }
+            if(QueryString.has("City") == true)
+            {
+                lbl11.innerHTML = QueryString.get("City");
+            }
+            if(QueryString.has("Pincode") == true)
+            {
+                lbl12.innerHTML = QueryString.get("Pincode");
+            }
+            debugger;
+            if(QueryString.has("paymentMethod") == true)
+            {
+                lbl13.innerHTML = QueryString.get("paymentMethod");
+            }
+            if(QueryString.has("Employmentstatus") == true)
+            {
+                lbl14.innerHTML = QueryString.get("Employmentstatus");
+            }
+            if(QueryString.has("WorkExperience") == true)
+            {
+                lbl15.innerHTML = QueryString.get("WorkExperience");
+            }
+        
+        }
+    </script>
+</body>
+</html>

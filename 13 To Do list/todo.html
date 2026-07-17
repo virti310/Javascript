@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="todo.css">
+<link rel="stylesheet" href="grid.css">
+</head>
+<body>
+    <div class="Box">
+            <div class="title">To Do list</div>
+            <div class="middle">
+                Text:
+                <br>
+                <input type="text" name="txtname" id="txt1">
+            </div>
+            <div class="Add">
+                <input type="hidden" name="hidIndex" id="hidIndex" value="">
+                <input type="button" value="Add" onclick="BtnAdd()" style="color: white; background-color: blue;">
+            </div>
+    </div> 
+    <br><br><br>
+    <div class="Box">
+     <div class="row">
+        <!-- task -->
+        <div class="col-4">
+            <div class="task">
+            <div class="title">Task</div>
+            <div class="middle">
+            
+
+           
+             <div id="AddRow" style="text-align: center;">   </div>
+          
+            
+            </div>
+        </div></div>
+        <!-- complete -->
+        <div class="col-4">
+            <div class="Complete">
+                <div class="title">Complete</div>
+                <div class="middle">
+                
+    
+                    <div id="Addcomplete" style="text-align: center;">   </div>
+                    
+                        
+                </div>
+        </div></div>
+        <!-- delete -->
+        <div class="col-4">
+            <div class="Delete_table">
+                <div class="title">Delete</div>
+                <div class="middle">
+                
+    
+                    <div id="AddDelete" style="text-align: center;">   </div>
+                    
+                </div>
+        </div>
+     </div>
+    </div>
+    </div>
+    <script src="newTodo.js"></script>
+</body>
+</html>

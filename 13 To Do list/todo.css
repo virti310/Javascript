@@ -1,0 +1,66 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.Box .title
+{
+    margin: auto;
+    border: 1px solid black;
+    width: 50%;
+    padding: 14px;
+    background-color: gainsboro;
+}
+.middle
+{
+    margin: auto;
+    border: 1px solid black;
+    width: 50%;
+    padding: 15px;
+}
+.Add
+{
+    margin: auto;
+    border: 1px solid black;
+    width: 50%;
+    height: 50px;
+    padding: 10px;
+    background-color: gainsboro;
+}
+.Add button
+{
+    background-color: #3d2cc4;
+    color: white;
+    padding: 4px;
+}
+.Done
+{
+    margin: auto;
+    border: 1px solid black;
+    width: 50%;
+    height: 50px;
+    padding: 10px;
+    background-color: gainsboro;
+}
+.Done button
+{
+    background-color: green;
+    color: white;
+    padding: 4px;
+}
+.Delete
+{
+    margin: auto;
+    border: 1px solid black;
+    width: 50%;
+    height: 50px;
+    padding: 10px;
+    background-color: gainsboro;
+}
+.Delete button
+{
+    background-color: maroon;
+    color: white;
+    padding: 4px;
+}
